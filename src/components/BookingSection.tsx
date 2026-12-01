@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { Check, Minus, Plus, X } from 'lucide-react';
+import { Check, Mail, Minus, Plus, X } from 'lucide-react';
 import type {
   ExperienceId,
   ExperienceItem,
@@ -83,6 +83,30 @@ export function BookingSection({
     return `${y}-${m}-${d}`;
   }, []);
 
+  const buildMailtoUrl = (refCode: string) => {
+    const subject = `[Tenuta Valmara] ${selectedExperience.title} — ${date} (${refCode})`;
+    const langLabel =
+      HOST_LANGUAGES.find((l) => l.code === tastingLang)?.label ?? tastingLang;
+    const lines = [
+      `Reference: ${refCode}`,
+      `Experience: ${selectedExperience.title}`,
+      `Date & Time: ${date} at ${timeSlot}`,
+      `Guests: ${guests}`,
+      `Tasting Language: ${langLabel}`,
+      `Name: ${name.trim()}`,
+      `Email: ${email.trim()}`,
+      phone.trim() ? `Phone: ${phone.trim()}` : null,
+      `Mendrisio SBB Pickup: ${trainPickup ? 'Yes' : 'No'}`,
+      reservedWines.length > 0
+        ? `Cellar Pickup Bottles: ${reservedWines.map((w) => `${w.name} (${w.vintage})`).join(', ')}`
+        : null,
+      notes.trim() ? `Notes: ${notes.trim()}` : null,
+      `Estimated Total: CHF ${grandTotal}`,
+    ].filter(Boolean);
+
+    return `mailto:info@sititicino.ch?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const nextErrors: Record<string, string> = {};
@@ -114,6 +138,10 @@ export function BookingSection({
       Math.floor(1000 + Math.random() * 8999)
     )}`;
     setConfirmedRef(code);
+
+    const mailtoLink = document.createElement('a');
+    mailtoLink.href = buildMailtoUrl(code);
+    mailtoLink.click();
   };
 
   return (
@@ -149,16 +177,28 @@ export function BookingSection({
                   {copy.hospitalityTitle}
                 </h3>
                 <dl className="space-y-3.5 text-[13px]">
-                  {copy.hospitalityNotes.map((item) => (
-                    <div key={item.label}>
-                      <dt className="text-[11px] uppercase tracking-[0.05em] text-[#615740]">
-                        {item.label}
-                      </dt>
-                      <dd className="text-[#12140D] mt-0.5 leading-[1.45]">
-                        {item.value}
-                      </dd>
-                    </div>
-                  ))}
+                  {copy.hospitalityNotes.map((item) => {
+                    const hasEmail = item.value.includes('info@sititicino.ch');
+                    return (
+                      <div key={item.label}>
+                        <dt className="text-[11px] uppercase tracking-[0.05em] text-[#615740]">
+                          {item.label}
+                        </dt>
+                        <dd className="text-[#12140D] mt-0.5 leading-[1.45]">
+                          {hasEmail ? (
+                            <a
+                              href="mailto:info@sititicino.ch"
+                              className="underline decoration-[#BCA38E] underline-offset-4 hover:text-[#5B1E28] transition-colors"
+                            >
+                              {item.value}
+                            </a>
+                          ) : (
+                            item.value
+                          )}
+                        </dd>
+                      </div>
+                    );
+                  })}
                 </dl>
               </div>
             </div>
@@ -239,13 +279,23 @@ export function BookingSection({
                     </div>
                   </dl>
 
-                  <button
-                    type="button"
-                    onClick={() => setConfirmedRef(null)}
-                    className="inline-flex items-center justify-center border border-[#BCA38E] hover:border-[#12140D] text-[#12140D] text-[13px] font-medium h-[44px] px-6 rounded-[36px] cursor-pointer transition-colors duration-150"
-                  >
-                    {copy.confirmation.modifyButton}
-                  </button>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href={buildMailtoUrl(confirmedRef)}
+                      className="inline-flex items-center justify-center gap-2 bg-[#000000] hover:bg-[#12140D] text-[#FFFFFF] text-[13px] font-medium h-[44px] px-6 rounded-[36px] transition-colors duration-150"
+                    >
+                      <Mail className="w-4 h-4" aria-hidden="true" />
+                      <span>{copy.confirmation.sendEmailButton}</span>
+                    </a>
+
+                    <button
+                      type="button"
+                      onClick={() => setConfirmedRef(null)}
+                      className="inline-flex items-center justify-center border border-[#BCA38E] hover:border-[#12140D] text-[#12140D] text-[13px] font-medium h-[44px] px-6 rounded-[36px] cursor-pointer transition-colors duration-150"
+                    >
+                      {copy.confirmation.modifyButton}
+                    </button>
+                  </div>
                 </motion.div>
               ) : (
                 <motion.form

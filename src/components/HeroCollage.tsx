@@ -150,6 +150,8 @@ export function HeroCollage({
                   src={IMAGES.heroVineyard}
                   alt="Terraced Merlot vineyards in Mendrisiotto, Ticino at golden hour"
                   referrerPolicy="no-referrer"
+                  fetchPriority="high"
+                  decoding="async"
                   onError={() => markError('hero')}
                   className="w-full h-full object-cover"
                 />

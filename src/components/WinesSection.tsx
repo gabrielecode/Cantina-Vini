@@ -103,6 +103,8 @@ export function WinesSection({
                       src={wine.image}
                       alt={`${wine.name} ${wine.vintage} bottle`}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       onError={() =>
                         setImgErrors((prev) => ({ ...prev, [wine.id]: true }))
                       }

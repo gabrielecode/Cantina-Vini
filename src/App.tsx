@@ -16,6 +16,7 @@ import {
   WINES,
 } from './data/wineryContent';
 import type { ExperienceId, Language } from './types/winery';
+import { syncSeoMetadata } from './utils/seo';
 
 function getInitialLanguage(): Language {
   if (typeof window === 'undefined') return 'en';
@@ -42,7 +43,7 @@ export default function App() {
   const quotes = PRESS_QUOTES[language];
 
   useEffect(() => {
-    document.documentElement.lang = language;
+    syncSeoMetadata(language);
   }, [language]);
 
   const scrollToSection = (id: string) => {

@@ -172,6 +172,7 @@ export interface WineryCopy {
       languageLabel: string;
       pickupBottlesLabel: string;
       totalLabel: string;
+      sendEmailButton: string;
       modifyButton: string;
     };
   };

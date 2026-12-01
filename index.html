@@ -3,13 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tenuta Valmara — Mendrisiotto Winery & Vineyard Tastings</title>
-    <meta name="description" content="Family-run vineyard and stone cantina in Castel San Pietro, Mendrisiotto, Ticino. Book private Merlot tastings, cellar verticals, and pergola lunches." />
-    <meta property="og:title" content="Tenuta Valmara — Mendrisiotto Winery & Vineyard Tastings" />
-    <meta property="og:description" content="Family-run vineyard and stone cantina in Castel San Pietro, Mendrisiotto, Ticino. Book private Merlot tastings, cellar verticals, and pergola lunches." />
+    <title>Tenuta Valmara – Winery &amp; Tastings in Mendrisiotto</title>
+    <meta
+      name="description"
+      content="Walk dry-stone Merlot terraces in Castel San Pietro, Ticino, and book private cellar tastings or pergola lunches with the Bernasconi family."
+    />
+    <meta
+      name="keywords"
+      content="Mendrisiotto winery, Ticino Merlot tasting, Castel San Pietro vineyard, Swiss wine tourism, cellar tasting Ticino, Tessin Weingut Degustation"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#12140D" />
+
+    <!-- OpenGraph Social Card -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tenuta Valmara" />
+    <meta property="og:title" content="Tenuta Valmara – Winery &amp; Tastings in Mendrisiotto" />
+    <meta
+      property="og:description"
+      content="Walk dry-stone Merlot terraces in Castel San Pietro, Ticino, and book private cellar tastings or pergola lunches with the Bernasconi family."
+    />
     <meta property="og:image" content="/src/assets/images/hero_mendrisiotto_vineyard_1796121114455.jpg" />
+    <meta property="og:image:alt" content="Terraced Merlot vineyards at golden hour in Castel San Pietro, Mendrisiotto, Ticino" />
+    <meta property="og:locale" content="en_CH" />
+    <meta property="og:locale:alternate" content="de_CH" />
+    <meta property="og:locale:alternate" content="it_CH" />
+
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tenuta Valmara – Winery &amp; Tastings in Mendrisiotto" />
+    <meta
+      name="twitter:description"
+      content="Walk dry-stone Merlot terraces in Castel San Pietro, Ticino, and book private cellar tastings or pergola lunches with the Bernasconi family."
+    />
+    <meta name="twitter:image" content="/src/assets/images/hero_mendrisiotto_vineyard_1796121114455.jpg" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,6 +45,66 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Schema.org Structured Data (Winery & Tasting Offers) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Winery",
+        "name": "Tenuta Valmara",
+        "description": "Family-run vineyard and 1894 stone cantina in Castel San Pietro, Mendrisiotto, Ticino offering guided Merlot tastings, cellar verticals, and pergola lunches.",
+        "email": "info@sititicino.ch",
+        "telephone": "+41 91 646 28 19",
+        "priceRange": "CHF 24 - CHF 95",
+        "servesCuisine": "Ticino Regional Pairings & Wine Tastings",
+        "availableLanguage": ["Italian", "German", "English"],
+        "image": "/src/assets/images/hero_mendrisiotto_vineyard_1796121114455.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via dei Vigneti 14",
+          "addressLocality": "Castel San Pietro",
+          "addressRegion": "TI",
+          "postalCode": "6874",
+          "addressCountry": "CH"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 45.8594,
+          "longitude": 9.0074
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "10:00",
+            "closes": "19:00"
+          }
+        ],
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "name": "Merlot & Limestone Walk",
+            "description": "90-minute guided walk across dry-stone terraces with four estate wines and Muggio valley formaggini.",
+            "price": "38",
+            "priceCurrency": "CHF"
+          },
+          {
+            "@type": "Offer",
+            "name": "Cantina Riserva Vertical",
+            "description": "120-minute candlelit vertical tasting of five library vintages of Valmara Merlot Riserva in the 1894 cellar.",
+            "price": "64",
+            "priceCurrency": "CHF"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pergola Table for Small Groups",
+            "description": "Three-hour private vineyard lunch for 4-10 guests with six estate bottles and seasonal Ticino dishes.",
+            "price": "95",
+            "priceCurrency": "CHF"
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#F4F6F7] text-[#12140D] antialiased selection:bg-[#ECE9C3] selection:text-[#12140D]">
     <div id="root"></div>

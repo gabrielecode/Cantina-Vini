@@ -35,7 +35,14 @@ export function Footer({
           </div>
 
           <div className="md:col-span-4 space-y-2 text-[12px] text-[#FFFFFF]/75">
-            <p className="text-[#FFFFFF] font-medium">{copy.contact}</p>
+            <p className="text-[#FFFFFF] font-medium">
+              <a
+                href="mailto:info@sititicino.ch"
+                className="hover:text-[#ECE9C3] underline decoration-[#FFFFFF]/30 underline-offset-4 transition-colors"
+              >
+                {copy.contact}
+              </a>
+            </p>
             <p className="leading-[1.6]">{copy.hours}</p>
           </div>
 

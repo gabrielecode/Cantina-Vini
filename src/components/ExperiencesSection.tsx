@@ -76,6 +76,8 @@ export function ExperiencesSection({
                       src={exp.image}
                       alt={exp.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       onError={() =>
                         setImgErrors((prev) => ({ ...prev, [exp.id]: true }))
                       }

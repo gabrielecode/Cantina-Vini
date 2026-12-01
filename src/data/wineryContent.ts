@@ -8,12 +8,12 @@ import type {
 } from '../types/winery';
 
 export const IMAGES = {
-  heroVineyard: '/src/assets/images/hero_mendrisiotto_vineyard_1796121114455.jpg',
-  cellarBarrels: '/src/assets/images/collage_cellar_barrels_1796121115759.jpg',
-  merlotPour: '/src/assets/images/collage_merlot_pour_1796121116276.jpg',
-  wineRiserva: '/src/assets/images/wine_valmara_riserva_1796121116927.jpg',
-  wineBianco: '/src/assets/images/wine_bianco_ticino_1796121116139.jpg',
-  pergolaTable: '/src/assets/images/experience_pergola_table_1796121117260.jpg',
+  heroVineyard: '/src/assets/images/hero_mendrisiotto_vineyard_1796121114455.webp',
+  cellarBarrels: '/src/assets/images/collage_cellar_barrels_1796121115759.webp',
+  merlotPour: '/src/assets/images/collage_merlot_pour_1796121116276.webp',
+  wineRiserva: '/src/assets/images/wine_valmara_riserva_1796121116927.webp',
+  wineBianco: '/src/assets/images/wine_bianco_ticino_1796121116139.webp',
+  pergolaTable: '/src/assets/images/experience_pergola_table_1796121117260.webp',
 } as const;
 
 export const COPY: Record<Language, WineryCopy> = {
@@ -123,7 +123,7 @@ export const COPY: Record<Language, WineryCopy> = {
         },
         {
           label: 'Direct desk',
-          value: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+          value: 'info@sititicino.ch · +41 91 646 28 19',
         },
       ],
       fields: {
@@ -168,6 +168,7 @@ export const COPY: Record<Language, WineryCopy> = {
         languageLabel: 'Hosted in',
         pickupBottlesLabel: 'Cellar Pickup Reserve',
         totalLabel: 'At-the-Cantina Total',
+        sendEmailButton: 'Send email to info@sititicino.ch',
         modifyButton: 'Adjust reservation details',
       },
     },
@@ -175,7 +176,7 @@ export const COPY: Record<Language, WineryCopy> = {
       tagline: 'Family viticulture in Mendrisiotto since 1958.',
       address: 'Via dei Vigneti 14 · 6874 Castel San Pietro · Ticino, Switzerland',
       hours: 'Cantina open Thursday to Sunday, 10:00 – 19:00 · Mon–Wed by appointment',
-      contact: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+      contact: 'info@sititicino.ch · +41 91 646 28 19',
       copyright: '© Tenuta Valmara — Famiglia Bernasconi',
     },
   },
@@ -285,7 +286,7 @@ export const COPY: Record<Language, WineryCopy> = {
         },
         {
           label: 'Direktkontakt',
-          value: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+          value: 'info@sititicino.ch · +41 91 646 28 19',
         },
       ],
       fields: {
@@ -330,6 +331,7 @@ export const COPY: Record<Language, WineryCopy> = {
         languageLabel: 'Sprache',
         pickupBottlesLabel: 'Vorgemerkte Flaschen',
         totalLabel: 'Betrag vor Ort',
+        sendEmailButton: 'E-Mail an info@sititicino.ch senden',
         modifyButton: 'Angaben anpassen',
       },
     },
@@ -337,7 +339,7 @@ export const COPY: Record<Language, WineryCopy> = {
       tagline: 'Familienweinbau im Mendrisiotto seit 1958.',
       address: 'Via dei Vigneti 14 · 6874 Castel San Pietro · Tessin, Schweiz',
       hours: 'Cantina geöffnet Do–So, 10:00 – 19:00 · Mo–Mi nach Vereinbarung',
-      contact: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+      contact: 'info@sititicino.ch · +41 91 646 28 19',
       copyright: '© Tenuta Valmara — Famiglia Bernasconi',
     },
   },
@@ -447,7 +449,7 @@ export const COPY: Record<Language, WineryCopy> = {
         },
         {
           label: 'Contatto diretto',
-          value: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+          value: 'info@sititicino.ch · +41 91 646 28 19',
         },
       ],
       fields: {
@@ -492,6 +494,7 @@ export const COPY: Record<Language, WineryCopy> = {
         languageLabel: 'Lingua',
         pickupBottlesLabel: 'Bottiglie riservate',
         totalLabel: 'Totale in cantina',
+        sendEmailButton: 'Invia email a info@sititicino.ch',
         modifyButton: 'Modifica i dettagli',
       },
     },
@@ -499,7 +502,7 @@ export const COPY: Record<Language, WineryCopy> = {
       tagline: 'Viticoltura familiare nel Mendrisiotto dal 1958.',
       address: 'Via dei Vigneti 14 · 6874 Castel San Pietro · Ticino, Svizzera',
       hours: 'Cantina aperta da giovedì a domenica, 10:00 – 19:00 · Lun–Mer su appuntamento',
-      contact: 'famiglia@tenutavalmara.ch · +41 91 646 28 19',
+      contact: 'info@sititicino.ch · +41 91 646 28 19',
       copyright: '© Tenuta Valmara — Famiglia Bernasconi',
     },
   },
