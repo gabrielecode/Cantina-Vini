@@ -1,0 +1,6 @@
+{
+  "name": "Tenuta Valmara — Mendrisiotto Winery & Tastings",
+  "description": "Family-run vineyard and wine cellar in Castel San Pietro, Mendrisiotto, Ticino. Book guided Merlot tastings, cellar verticals, and pergola lunches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
